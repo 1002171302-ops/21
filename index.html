@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הישרדות על האי - המהדורה הצבעונית</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Varela+Round&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1e293b;
+            --accent: #fbbf24;
+            --danger: #ef4444;
+            --success: #22c55e;
+            --info: #3b82f6;
+            --bg-light: #f8fafc;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            background-color: #e2e8f0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+            padding: 50px 0;
+            font-family: 'Assistant', sans-serif;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            border-radius: 40px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 60px;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        /* Slide Colors */
+        .slide-yellow { background-color: #fbbf24; color: #1e293b; }
+        .slide-dark { background-color: #1e293b; color: #ffffff; }
+        .slide-blue { background-color: #3b82f6; color: #ffffff; }
+        .slide-green { background-color: #22c55e; color: #ffffff; }
+        .slide-white { background-color: #ffffff; color: #1e293b; border: 2px solid #cbd5e1; }
+
+        h1, h2, h3 { font-family: 'Varela Round', sans-serif; margin: 0; }
+        
+        h1 { font-size: 90px; margin-bottom: 20px; text-align: center; }
+        .slide-title { 
+            font-size: 55px; 
+            margin-bottom: 30px; 
+            border-right: 15px solid; 
+            padding-right: 25px;
+            line-height: 1.2;
+        }
+        .slide-yellow .slide-title { border-color: #1e293b; }
+        .slide-dark .slide-title { border-color: #fbbf24; }
+        .slide-blue .slide-title { border-color: #fbbf24; }
+
+        p, li { font-size: 30px; line-height: 1.6; }
+        .highlight { font-weight: bold; text-decoration: underline; color: inherit; }
+        .word-tag { 
+            background: rgba(0,0,0,0.1); 
+            padding: 5px 15px; 
+            border-radius: 10px; 
+            display: inline-block;
+            margin: 5px;
+            border: 1px solid rgba(0,0,0,0.2);
+        }
+
+        /* Layout Helpers */
+        .flex-center { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; flex: 1; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 40px; }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 30px;
+            color: #1e293b;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .slide-dark .card { background: rgba(255, 255, 255, 0.1); color: #ffffff; }
+
+        .icon-box { font-size: 80px; margin-bottom: 20px; color: inherit; }
+        .slide-yellow .icon-box { color: #1e293b; }
+        
+        .footer { margin-top: auto; font-size: 24px; font-weight: bold; border-top: 2px solid rgba(0,0,0,0.1); padding-top: 20px; }
+    </style>
+</head>
+<body>
+
+<!-- שקופית 1 -->
+<div class="slide slide-yellow">
+    <div class="flex-center">
+        <i class="fa-solid fa-person-rays icon-box"></i>
+        <h1>הישרדות על האי!</h1>
+        <p style="font-size: 45px; font-weight: bold;">מי יזכה בחיים חדשים?</p>
+        <div style="margin-top: 50px;">
+            <p>השתלמות דוקאטי - עברית מדוברת</p>
+            <p style="font-size: 35px;"><strong>מגישות: היאם טרביה ופאתנה חיאדרי</strong></p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 2 -->
+<div class="slide slide-dark">
+    <h2 class="slide-title">הסיפור: אזהרה אחרונה!</h2>
+    <div style="display: flex; gap: 50px; align-items: center; flex: 1;">
+        <div style="flex: 1;">
+            <p>התקבלה <span class="word-tag">אזהרה</span> דחופה מהרשויות.</p>
+            <p>האי בסכנת <span class="word-tag">מפגע</span> סביבתי וצפוי לשקוע.</p>
+            <p><span class="word-tag">למרבה הצער</span> יש סירה אחת בלבד.</p>
+            <p>עלינו להפליג ולבחור את מי שיתרום ל<strong>איכות חיים</strong> במושבה החדשה.</p>
+        </div>
+        <div class="flex-center" style="flex: 0.6; background: rgba(255,255,255,0.1); border-radius: 50%; height: 400px;">
+            <i class="fa-solid fa-ship" style="font-size: 180px; color: #fbbf24;"></i>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 3 -->
+<div class="slide slide-blue">
+    <h2 class="slide-title">חימום: מילת הקסם</h2>
+    <div class="flex-center">
+        <div style="background: white; color: #1e293b; padding: 50px; border-radius: 40px; border: 10px dashed #fbbf24;">
+            <h3 style="font-size: 45px;">מהי המילה הכי אפקטיבית?</h3>
+            <p style="margin-top: 20px;">לו יכולתם לקחת מילה אחת מהרשימה שתשכנע את כולם,</p>
+            <p style="font-size: 35px; color: #3b82f6; font-weight: bold;">באיזו מילה תבחרו?</p>
+            <div style="margin-top: 20px; opacity: 0.8;">(רמז: לפיכך, הודות ל-, נוסף על כך)</div>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 4 -->
+<div class="slide slide-white">
+    <h2 class="slide-title" style="color: #1e293b;">המועמדים (1): הבריאות והרוח</h2>
+    <div class="grid-3">
+        <div class="card">
+            <i class="fa-solid fa-user-doctor" style="font-size: 60px; color: #ef4444;"></i>
+            <h3>סטודנטית לרפואה</h3>
+            <p>מומחית ב<strong>עזרה ראשונה</strong>. תטפל במי שיסבול מ<strong>סחרחורת</strong>.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-brain" style="font-size: 60px; color: #3b82f6;"></i>
+            <h3>פסיכולוגית</h3>
+            <p>מומחית ב<span class="word-tag">חוסן נפשי</span>. תמנע <strong>הקצנה</strong> ודיכאון.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-scroll" style="font-size: 60px; color: #fbbf24;"></i>
+            <h3>איש דת חכם</h3>
+            <p>דואג ל<span class="word-tag">אחידות</span> ומוסר. <strong>הגשים</strong> מטרות רבות.</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 5 -->
+<div class="slide slide-white">
+    <h2 class="slide-title" style="color: #1e293b;">המועמדים (2): תשתית ומשאבים</h2>
+    <div class="grid-3">
+        <div class="card" style="border-bottom: 8px solid #3b82f6;">
+            <i class="fa-solid fa-faucet" style="font-size: 60px; color: #3b82f6;"></i>
+            <h3>מהנדס</h3>
+            <p>יודע לתקן <span class="word-tag">משאבת מים</span> ולבנות מנגנונים.</p>
+        </div>
+        <div class="card" style="border-bottom: 8px solid #1e293b;">
+            <i class="fa-solid fa-calculator" style="font-size: 60px; color: #1e293b;"></i>
+            <h3>רואה חשבון</h3>
+            <p>יוודא שאין <span class="word-tag">הדלפה</span> של משאבים כספיים.</p>
+        </div>
+        <div class="card" style="border-bottom: 8px solid #ec4899;">
+            <i class="fa-solid fa-baby-carriage" style="font-size: 60px; color: #ec4899;"></i>
+            <h3>אשת רואה החשבון</h3>
+            <p>בהיריון. מייצגת את המשכיות ה<strong>תעשייה</strong> והדור הבא.</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 6 -->
+<div class="slide slide-white">
+    <h2 class="slide-title" style="color: #1e293b;">המועמדים (3): סדר וחוק</h2>
+    <div class="grid-3">
+        <div class="card">
+            <i class="fa-solid fa-gavel" style="font-size: 60px;"></i>
+            <h3>עורך דין</h3>
+            <p>יודע <span class="word-tag">ליישם</span> חוקים ולמנוע <strong>סכסוך</strong>.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-bullhorn" style="font-size: 60px;"></i>
+            <h3>פוליטיקאי</h3>
+            <p>בעל כושר שכנוע <span class="word-tag">אפקטיבי</span>. יגבש את הצוות.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-shield" style="font-size: 60px;"></i>
+            <h3>שוטר עם נשק</h3>
+            <p>תפקידו <span class="word-tag">לאכוף</span> סדר ולהגן עלינו.</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 7 -->
+<div class="slide slide-green">
+    <h2 class="slide-title">התקנות של האי</h2>
+    <div style="flex: 1; display: flex; flex-direction: column; justify-content: center;">
+        <p><i class="fa-solid fa-circle-check"></i> אסור להיות <span class="word-tag">בוטה</span> בדיון.</p>
+        <p><i class="fa-solid fa-circle-check"></i> יש לשמור על שקט ב<strong>שעות המנוחה</strong>.</p>
+        <p><i class="fa-solid fa-circle-check"></i> <strong>הימנעות</strong> מדיבור פירושה פסילה מהסירה.</p>
+        <p><i class="fa-solid fa-circle-check"></i> <span class="word-tag">נוסף על כך</span>, עליכם להשתמש במילים החדשות!</p>
+    </div>
+</div>
+
+<!-- שקופית 8 -->
+<div class="slide slide-dark">
+    <h2 class="slide-title">משימת בזק: מי בסיכון?</h2>
+    <div class="flex-center">
+        <i class="fa-solid fa-triangle-exclamation" style="font-size: 120px; color: #ef4444; margin-bottom: 30px;"></i>
+        <h3 style="font-size: 40px; color: #fbbf24;">מי שייך ל<strong>קבוצת סיכון</strong>?</h3>
+        <p style="margin-top: 20px;">דקה אחת לדיון סוער: מי יקבל <strong>קנס</strong> ומי יקבל מקום?</p>
+    </div>
+</div>
+
+<!-- שקופית 9 -->
+<div class="slide slide-white">
+    <h2 class="slide-title" style="color: #1e293b;">הדילמה הגדולה</h2>
+    <div style="display: flex; align-items: center; justify-content: center; flex: 1; gap: 60px;">
+        <div style="font-size: 200px; color: #fbbf24; font-weight: bold; text-shadow: 10px 10px 0px #1e293b;">2</div>
+        <div style="max-width: 600px;">
+            <p>יש רק שני מקומות.</p>
+            <p>האם תבחרו במי שמביא <strong>איכות חיים</strong>?</p>
+            <p>או במי שמונע <strong>נזק</strong> מיידי?</p>
+            <p>אל תתנו ל<strong>דעה קדומה</strong> להשפיע עליכם!</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 10 -->
+<div class="slide slide-yellow">
+    <h2 class="slide-title">הכלים של דוקאטי</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>פתיחה</h3>
+            <p>"אני <span class="highlight">טוען</span> ש..."<br>"אין ספק ש..."</p>
+        </div>
+        <div class="card">
+            <h3>חיבור</h3>
+            <p>"<span class="highlight">לפיכך</span> עלינו..."<br>"<span class="highlight">הודות ל-</span>..."</p>
+        </div>
+        <div class="card">
+            <h3>סיכום</h3>
+            <p>"<span class="highlight">בשורה התחתונה</span>"<br>"הבחירה בי תשתלם"</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 11 -->
+<div class="slide slide-dark" style="background-color: #ef4444;">
+    <h2 class="slide-title">הדלפה! (מצב חירום)</h2>
+    <div class="flex-center">
+        <div style="background: white; color: #ef4444; padding: 40px; border-radius: 30px;">
+            <h3 style="font-size: 40px;">התקבלה <span class="word-tag">תלונה</span> חריפה!</h3>
+            <p style="color: #1e293b;">הסירה דולפת! הנואמים חייבים להרגיע את הציבור ולהציג פתרון <span class="word-tag">אפקטיבי</span>.</p>
+            <p style="margin-top: 20px; font-weight: bold;">מילות חובה: מודעות, חוסן, אחידות.</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 12 -->
+<div class="slide slide-blue">
+    <h2 class="slide-title">נאום ההישרדות</h2>
+    <div class="flex-center">
+        <i class="fa-solid fa-microphone-lines" style="font-size: 150px; margin-bottom: 30px;"></i>
+        <p style="font-size: 40px;">דקה אחת לכל דמות.</p>
+        <p>נסו לא להיות <span class="word-tag">מסורבלים</span>!</p>
+    </div>
+</div>
+
+<!-- שקופית 13 -->
+<div class="slide slide-white">
+    <h2 class="slide-title" style="color: #1e293b;">החלטת הרשות המקומית</h2>
+    <div class="flex-center">
+        <p>השופטים מתכנסים להחלטה.</p>
+        <p>האם מישהו <span class="word-tag">הרתחיח</span> אתכם בטיעון שלו?</p>
+        <p>מי <strong>מפר</strong> את התקנות ומי מצטיין?</p>
+        <i class="fa-solid fa-users-rectangle" style="font-size: 100px; color: #1e293b; margin-top: 40px;"></i>
+    </div>
+</div>
+
+<!-- שקופית 14 -->
+<div class="slide slide-green">
+    <h2 class="slide-title">סיכום והצטברות</h2>
+    <div class="grid-3">
+        <div class="card">
+            <i class="fa-solid fa-brain"></i>
+            <p>הגדלנו את ה<strong>מודעות</strong> השפתית.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-comments"></i>
+            <p>ניהלנו שיח <span class="word-tag">אפקטיבי</span>.</p>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <p><strong>הגשמנו</strong> את מטרת ההשתלמות!</p>
+        </div>
+    </div>
+</div>
+
+<!-- שקופית 15 -->
+<div class="slide slide-yellow">
+    <div class="flex-center">
+        <i class="fa-solid fa-trophy" style="font-size: 120px; margin-bottom: 30px;"></i>
+        <h1>הפלגנו לדרך חדשה!</h1>
+        <p style="font-size: 35px;">תודה רבה על שיתוף פעולה <span class="word-tag">חריגה</span> לטובה.</p>
+        <div style="margin-top: 50px;">
+            <p>ניפגש ביבשה!</p>
+            <p style="font-size: 32px; font-weight: bold;">מגישות: היאם טרביה ופאתנה חיאדרי</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
